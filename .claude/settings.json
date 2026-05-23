@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "deny": [
+      "**/node_modules/**",
+      "**/.env",
+      "**/.env.*",
+      "**/build/**",
+      "**/dist/**",
+      "**/.git/**",
+      "**/coverage/**",
+      "**/*.log"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Session ended at $(date)' >> /tmp/claude-session.log"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+# Personal overrides (never commit)
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Node
+node_modules/
+build/
+dist/
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

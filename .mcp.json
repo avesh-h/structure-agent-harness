@@ -1,0 +1,6 @@
+{
+  "_comment": "MCP (Model Context Protocol) server connections.",
+  "_comment2": "Add external tools here: databases, ticketing systems, docs, etc.",
+  "_comment3": "Example: connect to a MongoDB MCP server to let Claude query your DB directly.",
+  "mcpServers": {}
+}
